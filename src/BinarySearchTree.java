@@ -244,6 +244,9 @@ public class BinarySearchTree {
         if(isEmpty()){
             return -1;
         }
+        if(node == null) {
+            return 0;
+        }
         return 1 + Math.max(heightFind(node.left), heightFind(node.right));
     }
 
